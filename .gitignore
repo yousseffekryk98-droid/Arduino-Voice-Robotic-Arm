@@ -1,0 +1,122 @@
+# Arduino Projects - .gitignore
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arduino IDE
+*.hex
+*.elf
+*.o
+build/
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE Settings
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build outputs
+dist/
+build/
+*.out
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*~
+
+# OS-specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Arduino IDE settings
+.arduino15/
+.clang/
+
+# Library cache
+libraries/
+
+# Upload cache
+applet/
+
+# Output files from serial monitor
+*.log
+
+# Python cache from any scripts
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Node modules (if using Arduino with Node.js)
+node_modules/
+
+# Documentation build files
+site/
+docs/_build/
+
+# PlatformIO cache
+.pio/
+.pioenvs/
+
+# Secrets (if any are added)
+secrets.h
+config.h
+credentials.txt
+
+# Test output
+test_output/
+.coverage
+
+# Editor backups
+*.sublime-workspace
+*.sublime-project
+
+# Miscellaneous
+.cache/
+*.class
+.classpath
+.project
+.pydevproject
+*.sln
+*.suo
+*.vcxproj
+*.vcxproj.filters
+
+# Serial port monitor logs
+serial_monitor.log
+
+# Bluetooth/WiFi credential secrets
+wifi_config.txt
+bluetooth_config.txt
+network_settings.txt
