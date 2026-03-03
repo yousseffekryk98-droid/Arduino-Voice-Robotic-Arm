@@ -1,6 +1,35 @@
-# Robotic Arm Project 🤖
+# Arduino Voice-Controlled Robotic Arm 🤖
 
-Professional 6-DOF robotic arm with voice control and coordinated servo movements.
+A high-precision, 6-degree-of-freedom (6-DOF) robotic arm powered by Arduino and the PCA9685 PWM driver. This project features integrated voice command control using the Voice Recognition V3 module and a stepper-driven base for 360-degree rotation.
+
+## 🌟 Key Features
+
+- **6-Axis Articulation**: Full range of motion including Shoulder, Elbow, Wrist, and Twist
+- **Voice Integration**: Real-time command execution via the Voice Recognition V3 module
+- **Precise Gripper Control**: Calibrated servo limits (35° closed / 180° open) to prevent motor strain
+- **I2C Efficiency**: Uses the PCA9685 driver to control multiple servos using only two Arduino pins (A4/A5)
+- **Hybrid Actuation**: Combines high-torque servos with a stepper motor for a stable, rotating base
+- **Coordinated Pick-and-Place Sequences**: Synchronized multi-servo movements
+
+## 🛠️ Hardware Stack
+
+| Component | Purpose |
+|-----------|---------|
+| Arduino Uno/Nano | Main Controller |
+| PCA9685 | 16-Channel PWM Servo Driver (I2C) |
+| Voice Recognition V3 | Audio Command Processing |
+| 6x MG996R/SG90 Servos | Joint Actuation |
+| Nema 17 Stepper | Base Rotation |
+
+## 📌 Pin Mapping (PCA9685)
+
+| Channel | Joint | Servo Type |
+|---------|-------|-----------|
+| 0 & 1 | Shoulder | Dual Synchronized |
+| 2 | Elbow | Single |
+| 3 | Wrist | Single |
+| 4 | Twist | Single |
+| 5 | Gripper | End Effector |
 
 ## Project Overview
 
