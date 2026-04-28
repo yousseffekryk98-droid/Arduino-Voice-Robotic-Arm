@@ -310,6 +310,7 @@ MIT License - See [LICENSE](LICENSE) file
 | Servo Calibration | 🧪 Testing |
 | Stepper Integration | 🔄 In Dev |
 | Documentation | ✅ Complete |
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/553b40f2-9a28-4234-9324-dc3b07cedda3" />
 
 **Happy Building! 🚀**
 
